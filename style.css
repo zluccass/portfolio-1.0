@@ -1,0 +1,77 @@
+/* vale pra tudo: o tamanho inclui padding e borda */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background-color: #111111;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;            /* espaço entre linhas */
+}
+
+/* caixa central */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1, h2 { color: orange; }
+
+a { color: orange; }
+
+/* lado a lado; em tela pequena, quebra pra baixo */
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 60px 0;
+}
+
+.foto {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;           /* corta sem esticar */
+  object-position: top;        /* mostra a parte de cima */
+  border-radius: 50%;          /* círculo */
+  border: 4px solid orange;
+}
+
+section, footer { padding: 30px 0; }
+
+.botao {
+  display: inline-block;
+  margin: 0 10px 10px 0;
+  padding: 10px 20px;
+  background-color: orange;
+  color: #111111;
+  border-radius: 8px;
+  text-decoration: none;       /* tira o sublinhado */
+  font-weight: bold;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;            /* tira as bolinhas */
+  padding: 0;
+}
+
+.tags li {
+  border: 1px solid orange;
+  border-radius: 20px;
+  padding: 4px 16px;
+}
+
+.card {
+  background-color: #1c1c1c;
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.2s;  /* anima a mudança */
+}
+
+/* o que acontece com o mouse em cima */
+.card:hover { transform: translateY(-4px); }
