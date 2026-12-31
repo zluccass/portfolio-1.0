@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li>Inicío</li>
+        <li>Sobre Mim</li>
+        <li>Projetos</li>
+        <li>Staks</li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- SESSÃO 1 -->
+  <section class="sessao1">
+    <h1>Lucas Pereira</h1>
+
+    <h2>Estudante de Engenharia de Software</h2>
+
+    <p>
+      Sou movido a curiosidade. Gosto de tecnologia, de entender como as
+      coisas funcionam e de aprender colocando a mão na massa.
+    </p>
+
+    <p>Disponível para estágio</p>
+
+    <div>
+      <div class="botoes">
+        <a class="btn cheio" href="#projetos">
+          Ver Projetos
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </a>
+
+        <a class="btn vazio" href="#sobre">
+          Sobre Mim
+          <span class="material-symbols-outlined">person</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SESSÃO 2 -->
+  <section>
+    <div class="sobre">
+      <h3>Sobre Mim</h3>
+
+      <p>
+        Sou estudante de Engenharia de Software na Universidade Católica de
+        Brasília e sempre tive curiosidade em entender como a tecnologia
+        funciona. O interesse por computadores foi o que me aproximou da
+        programação e me motivou a seguir nessa área.
+        Gosto de aprender coisas novas, explorar diferentes tecnologias e
+        transformar conhecimento em prática por meio de projetos. Acredito
+        que cada experiência é uma oportunidade de evoluir, desenvolver
+        minhas habilidades e encontrar novas soluções.
+        Atualmente, busco uma oportunidade de estágio em Tecnologia e
+        Informática, onde possa colocar meus conhecimentos em prática,
+        aprender com outros profissionais e continuar construindo minha
+        trajetória na área.
+      </p>
+    </div>
+
+    <div>
+  </section>
+
+  <!-- SESSÃO 3 -->
+  <section id="projeto">
+    <h2>Projeto</h2>
+
+    <article class="card projeto">
+      <div class="capa">
+        <img src="img/clinica.png" alt="Tela inicial do IntegraMed" />
+
+        <div class="capa-texto">
+          <h3>IntegraMed</h3>
+        </div>
+      </div>
+
+      <div class="corpo">
+        <p class="sub">↗ Sistema de gestão para clínica médica</p>
+
+        <p id="descricao" class="descricao">
+          O IntegraMed nasceu de um projeto de banco de dados na faculdade. A
+          ideia era não deixar o banco só no papel: modelamos tudo em MySQL e
+          construímos uma aplicação web com Java e Spring Boot em cima dele. O
+          sistema reúne o cadastro de pacientes, profissionais de saúde e
+          medicamentos, agendamento de consultas, relatórios e acesso separado
+          por perfil de usuário.
+        </p>
+
+        <button id="ver-mais" class="ver-mais">+ ver mais</button>
+
+        <ul class="caixas">
+          <li>Java</li>
+          <li>Spring Boot</li>
+          <li>Spring Security</li>
+          <li>HTML</li>
+          <li>MySQL</li>
+          <li>Maven</li>
+        </ul>
+
+        <div class="rodape">
+          <span>Projeto acadêmico • 2026</span>
+
+          <div class="acoes">
+            <a class="icone" href="https://github.com/Jean-Ribeiro13/Projeto-SGBD-Clinica" target="_blank">
+              <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+            </a>
+
+            <button id="ver-fotos" class="fotos">VER FOTOS</button>
+          </div>
+        </div>
+
+        <dialog id="galeria">
+          <div class="cabecalho">
+            <h2>Galeria do Projeto</h2>
+            <button id="fechar" aria-label="Fechar">✕</button>
+          </div>
+
+          <div class="grade">
+            <img src="img/clinica.png" alt="Tela inicial" />
+            <img src="img/cadastro.png" alt="Cadastro de usuário" />
+            <img src="img/agendar.png" alt="Agendamento de consulta" />
+          </div>
+        </dialog>
+
+        <dialog id="ampliada">
+          <img id="foto-grande" alt="" />
+        </dialog>
+      </div>
+    </article>
+
+    <article class="card projeto">
+      <div class="capa em-breve">
+        <h3>EM BREVE</h3>
+      </div>
+
+      <div class="corpo">
+        <p class="sub">↗ Novo projeto em desenvolvimento</p>
+
+        <p class="descricao">
+          Em breve, um novo projeto estará disponível por aqui.
+        </p>
+
+        <ul class="caixas">
+          <li>EM DESENVOLVIMENTO</li>
+        </ul>
+
+        <div class="rodape">
+          <span>Em breve</span>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- SESSÃO 4 -->
+  <section>
+    <h5>Stacks</h5>
+
+    <p>O que eu sei</p>
+
+    <div class="habilidades">
+      <ul class="ferramentas">
+        <li>Java</li>
+        <li>C</li>
+        <li>MySQL</li>
+        <li>SQL</li>
+        <li>GitHub</li>
+      </ul>
+
+      <p>Estudando agora</p>
+
+      <ul class="estudando">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>TypeScript</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SESSÃO 5 -->
+  <section id="contato">
+    <h2>Contato</h2>
+
+    <h5>Bora conversar?</h5>
+
+    <p>
+      Tem uma vaga, um projeto ou uma dica pra quem está começando?
+      Me chama, vou gostar de ouvir.
+    </p>
+
+    <div class="informacoes">
+      <div class="item-contato">
+        <span>E-mail</span>
+
+        <a href="mailto:Lucaspensador123@gmail.com">
+          Lucaspensador123@gmail.com
+        </a>
+      </div>
+
+      <div class="item-contato">
+        <span>LinkedIn</span>
+
+        <a href="https://www.linkedin.com/in/lucas-pereira-a066b7327/" target="_blank">
+          LinkedIn
+        </a>
+      </div>
+
+      <div class="item-contato">
+        <span>GitHub</span>
+
+        <a href="https://github.com/zluccass" target="_blank">
+          GitHub
+        </a>
+      </div>
+
+      <div class="item-contato">
+        <span>Local</span>
+
+        <p>Águas Lindas de Goiás · Disponível para o DF</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>Feito por Lucas Pereira</p>
+
+    <p>© 2027</p>
+
+    <a href="#">Voltar ao topo ↑</a>
+  </footer>
+</body>
+
+</html>
