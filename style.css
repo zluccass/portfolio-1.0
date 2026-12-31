@@ -4,31 +4,14 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: #111111;
   color: rgb(255, 255, 255, 0.9);
   font-family: "Poppins";
-}
-
-header {
-  width: 100%;
-  display: flex;
-  padding: 4%;
-  justify-content: end;
-  align-items: center;
-  position: fixed;
-  z-index: 99;
-
-
-  ul {
-    display: flex;
-    gap: 24px;
-    list-style-type: none;
-    background-color: rgba(255, 166, 0, 0.788);
-    padding: 14px 20px;
-    border-radius: 12px;
-    backdrop-filter: blur(20px);
-  }
 }
 
 section {
@@ -38,33 +21,19 @@ section {
   padding: 4%;
 }
 
-.inicio {
-  justify-content: center;
-  height: 100vh;
-  align-items: center;
-
-  h1 {
-    font-size: 7vh;
-  }
-}
-
 p {
   opacity: 0.8;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
+/* botões (início e contato) */
 .botoes {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  justify-content: center;
+  justify-content: flex-start;
   margin-top: 28px;
   opacity: 0.8;
   transition: all .3s;
-
 }
 
 .btn {
@@ -76,7 +45,6 @@ html {
   border-radius: 4px;
   font-weight: bold;
   text-decoration: none;
-  border-radius: 40px;
 }
 
 .cheio {
@@ -94,110 +62,752 @@ html {
 }
 
 
-.sobre-card {
+/* =====================================================
+   2. MENU
+   ===================================================== */
+
+header {
+  width: 100%;
+  display: flex;
+  padding: 16px 4%;
+  justify-content: end;
+  align-items: center;
+  backdrop-filter: blur(20px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  background-color: rgba(255, 166, 0, 0.788);
+
+  ul {
     display: flex;
-    align-items: center;
-    gap: 50px;
-
-    padding: 40px;
-
-    background-color: #151515;
-    border: 1px solid #292929;
-    border-radius: 16px;
-}
-
-.tituloSobre {
-    font-size: 42px;
-    font-weight: 600;
-    min-width: 220px;
-}
-
-.sobre-card p {
-    line-height: 1.8;
-    flex: 1;
-    color: rgba(255, 255, 255, 0.75);
-}
-
-
-@media (max-width: 700px) {
-    .sobre-card {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 20px;
-    }
-
-    .tituloSobre {
-        min-width: auto;
-    }
+    gap: 24px;
+    list-style-type: none;
+  }
 }
 
 header ul li a {
-    color: white;
-    text-decoration: none;
+  color: white;
+  text-decoration: none;
+}
+
+/* menu no celular */
+@media (max-width: 760px) {
+  header {
+    justify-content: center;
+  }
+
+  header ul {
+    gap: 14px;
+  }
 }
 
 
+/* =====================================================
+   3. INÍCIO
+   ===================================================== */
+.inicio {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+  height: auto;
+  min-height: 100vh;
+  padding: 110px 6% 60px;
+  text-align: left;
+  background: #111;
+}
 
-.card.projeto { padding: 0; overflow: hidden; max-width: 560px;}
-.capa { position: relative; }
-.capa img { display: block; width: 100%; height: 250px; object-fit: cover; object-position: top; }
+/*  texto  */
+.inicio-texto {
+  flex: 1;
+}
+
+.inicio h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2.5rem, 6vw, 8rem);
+  white-space: nowrap;
+  line-height: 1.1;
+  margin: 20px 0 8px;
+}
+
+.inicio h2 {
+  color: orange;
+  margin-bottom: 16px;
+}
+
+.inicio p {
+  max-width: 560px;
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* disponível para estágio */
+.inicio .status {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 15px;
+  border: 1px solid orange;
+  color: orange;
+  font-weight: 600;
+  opacity: 0.7;
+}
+
+.ponto {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: orange;
+  animation: pulsar 1.6s infinite;
+}
+
+@keyframes pulsar {
+  from {
+    box-shadow: 0 0 0 0 orange;
+  }
+
+  to {
+    box-shadow: 0 0 0 10px transparent;
+  }
+}
+
+/* faculdade, linguagens e local */
+.destaques {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  list-style: none;
+  margin-top: 24px;
+}
+
+.destaques li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.destaques span {
+  color: orange;
+}
+
+.inicio .botoes {
+  justify-content: flex-start;
+  opacity: 1;
+  margin-top: 32px;
+}
+
+/*  foto e moldura  */
+.inicio-foto {
+  width: min(40%, 540px);
+}
+
+.moldura {
+  position: relative;
+  padding: 18px;
+  background: #191919;
+}
+
+.moldura::before,
+.moldura::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  border: 4px solid orange;
+}
+
+.moldura::before {
+  top: 0;
+  left: 0;
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.moldura::after {
+  bottom: 0;
+  right: 0;
+  border-left: 0;
+  border-top: 0;
+}
+
+.inicio .foto {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.inicio-foto figcaption {
+  margin-top: 14px;
+  text-align: center;
+  font-family: monospace;
+  font-size: 1rem;
+  color: #aaa;
+}
+
+/*  tamanho da foto  */
+.inicio-foto {
+  width: min(100%, 370px);
+  margin-right: 15%;
+}
+
+/*  centralizar o texto */
+.inicio-texto {
+  text-align: center;
+}
+
+.inicio-texto p {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.inicio .destaques {
+  justify-content: center;
+}
+
+.inicio .botoes {
+  justify-content: center;
+}
+
+/* efeito de digitação  */
+#digitando {
+  min-height: 1.6em;
+}
+
+#digitando::after {
+  content: "|";
+  margin-left: 4px;
+  animation: piscar 1s step-end infinite;
+}
+
+/*  início no celular */
+@media (max-width: 760px) {
+  .inicio {
+    flex-direction: column-reverse;
+  }
+
+  .inicio-foto {
+    width: 100%;
+    max-width: 380px;
+  }
+
+  .inicio h1 {
+    font-size: 11vw;
+  }
+}
+
+/* =====================================================
+   4. SOBRE MIM
+   ===================================================== */
+#sobre {
+  background: #f6f6f2;
+  color: #111;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  align-items: center;
+  padding: 90px 6%;
+}
+
+#sobre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tituloSobre {
+  grid-column: 1 / -1;
+  font-size: 2.4rem;
+  margin-bottom: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+/*  card do texto  */
+.sobre-card {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 40px;
+  background-color: #151515;
+  border: 1px solid #292929;
+  border-radius: 16px;
+}
+
+.sobre-card p {
+  line-height: 1.8;
+  flex: 1;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@media (max-width: 700px) {
+  .sobre-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .tituloSobre {
+    min-width: auto;
+  }
+}
+
+.sobre-card {
+  max-width: 700px;
+  padding: 28px;
+  margin-top: 20px;
+}
+
+#sobre .sobre-card {
+  max-width: none;
+  margin: 0;
+  background: white;
+  border: 0;
+  border-left: 6px solid orange;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#sobre .sobre-card p {
+  color: #222;
+  font-size: 1.05rem;
+}
+
+#sobre .sobre-card {
+  max-width: 800px;
+}
+
+@media (max-width: 760px) {
+  #sobre {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =====================================================
+   5. PROJETOS
+   ===================================================== */
+#Projetos {
+  background: #1b1b1b;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+/* dois cards lado a lado */
+#Projetos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+#Projetos>h2 {
+  grid-column: 1 / -1;
+  align-items: center;
+  text-align: center;
+}
+
+.tituloProjeto {
+  grid-column: 1 / -1;
+  font-size: 2.4rem;
+  margin-bottom: 20px;
+}
+
+/*  card */
+.card.projeto {
+  padding: 0;
+  overflow: hidden;
+  max-width: 560px;
+}
+
+#Projetos .card {
+  max-width: none;
+  background: #171717;
+  border: 1px solid #333;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* capa */
+.capa {
+  position: relative;
+}
+
+.capa img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: top;
+}
+
 .capa-texto {
-  position: absolute; left: 0; right: 0; bottom: 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
   padding: 60px 20px 10px;
-  background: linear-gradient(transparent, #1c1c1c);  /* degradê sobre a foto */
+  background: linear-gradient(transparent, #1c1c1c);
+  /* degradê sobre a foto */
 }
-.capa-texto h3 { margin: 10px 0 0; font-size: 1.5rem; }
-.selo { display: inline-block; margin-right: 6px; padding: 3px 10px; border-radius: 4px; background: #333; font-size: 0.8rem; font-weight: bold; }
-.corpo { padding: 20px; }
-.sub { color: orange; font-family: monospace; }
+
+.capa-texto h3 {
+  margin: 10px 0 0;
+  font-size: 1.5rem;
+}
+
+.selo {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 3px 10px;
+  border-radius: 4px;
+  background: #333;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+/* texto do card */
+.corpo {
+  padding: 20px;
+}
+
+#Projetos .corpo {
+  padding: 28px;
+}
+
+.sub {
+  color: orange;
+  font-family: monospace;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#Projetos .sub {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
 /* mostra só 3 linhas */
-.descricao { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.descricao.aberta { display: block; }
-.ver-mais { background: none; border: 0; color: orange; font: 1rem monospace; cursor: pointer; padding: 0; }
-.caixas { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
-.caixas li { border: 1px solid #3a3a3a; border-radius: 4px; padding: 6px 12px; color: #bbb; font-family: monospace; }
-.rodape { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; border-top: 1px solid #333; padding-top: 16px; font: 0.9rem monospace; color: #999; }
-.acoes { display: flex; gap: 8px; }
-.icone img { display: block; width: 42px; height: 42px; }
-.fotos { background: orange; color: #111; border: 0; border-radius: 4px; padding: 0 16px; font-weight: bold; cursor: pointer; }
+.descricao {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 
-/* ---------- galeria ---------- */
-dialog { width: 92%; max-width: 900px; background: #141414; color: white; border: 1px solid #333; border-radius: 12px; padding: 20px; }
-dialog::backdrop { background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(8px); }  /* fundo desfocado */
-.cabecalho { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #333; margin-bottom: 16px; }
-.cabecalho button { background: none; border: 0; color: white; font-size: 1.6rem; cursor: pointer; }
-.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-.grade img { width: 100%; height: 220px; object-fit: cover; object-position: top; border: 1px solid #333; border-radius: 8px; cursor: zoom-in; transition: 0.2s; }
-.grade img:hover { border-color: orange; transform: scale(1.02); }
-#ampliada { width: auto; max-width: 95vw; padding: 8px; cursor: zoom-out; }
-#foto-grande { display: block; max-width: 100%; max-height: 88vh; margin: auto; }
+.descricao.aberta {
+  display: block;
+}
 
+#Projetos .descricao {
+  line-height: 1.9;
+  margin-bottom: 14px;
+}
 
+.ver-mais {
+  background: none;
+  border: 0;
+  color: orange;
+  font: 1rem monospace;
+  cursor: pointer;
+  padding: 0;
+}
 
+#Projetos .ver-mais {
+  margin-bottom: 22px;
+}
 
+/* tecnologias */
+.caixas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  list-style: none;
+  padding: 0;
+}
 
+.caixas li {
+  border: 1px solid #8f8e8e;
+  padding: 6px 12px;
+  color: #ffffff;
+  font-family: monospace;
+  font-size: 11px;
+}
 
+#Projetos .caixas {
+  gap: 8px;
+  margin-bottom: 26px;
+}
 
+#Projetos .caixas li {
+  padding: 9px 16px;
+}
 
+/* rodapé do card*/
+.rodape {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #333;
+  padding-top: 16px;
+  font: 0.9rem monospace;
+  color: #999;
+}
 
+.acoes {
+  display: flex;
+  gap: 8px;
+}
 
+.icone img {
+  display: block;
+  width: 42px;
+  height: 42px;
+}
 
+.fotos {
+  background: orange;
+  color: #000000;
+  border: 0;
+  border-radius: 1px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px; 
+  font-weight: 900;
+   font-family: Arial, sans-serif;
+  cursor: pointer;
+}
 
-
-
-
-
+/* card "em breve" */
 .em-breve {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #151515;
-  min-height: 220px;
+  background-color: #080808cc;
+  height: 250px;
 }
 
 .em-breve h3 {
-  font-size: 42px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: 4px;
   color: #ffffff;
+}
+
+/* galeria de fotos */
+dialog {
+  width: 92%;
+  max-width: 900px;
+  background: #141414;
+  color: white;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+dialog {
+  margin: auto;
+}
+
+/* fundo desfocado */
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  margin-bottom: 16px;
+}
+
+.cabecalho button {
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.grade img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid #333;
+  cursor: zoom-in;
+  transition: 0.2s;
+}
+
+.grade img:hover {
+  border-color: orange;
+  transform: scale(1.02);
+}
+
+#ampliada {
+  width: auto;
+  max-width: 95vw;
+  padding: 8px;
+  cursor: zoom-out;
+}
+
+#foto-grande {
+  display: block;
+  max-width: 100%;
+  max-height: 88vh;
+  margin: auto;
+}
+
+/* projetos no celular */
+@media (max-width: 760px) {
+  #Projetos {
+    display: flex;
+  }
+}
+
+
+/* =====================================================
+   6. STACKS
+   ===================================================== */
+#stacks {
+  background: #111;
+  border-top: 3px solid orange;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+#stacks {
+  align-items: center;
+  text-align: center;
+}
+
+#stacks h5 {
+  font-size: 2.4rem;
+}
+
+#stacks p {
+  margin: 28px 0 16px;
+  color: orange;
+  font-weight: 600;
+}
+
+/* blocos das linguagens */
+.ferramentas,
+.estudando {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  list-style: none;
+}
+
+.ferramentas li,
+.estudando li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 112px;
+  padding: 18px 8px;
+  background: #151515;
+  border: 1px solid #292929;
+  font-size: 0.85rem;
+  transition: 0.2s;
+}
+
+.ferramentas li:hover,
+.estudando li:hover {
+  border-color: orange;
+  transform: translateY(-4px);
+}
+
+.habilidades img {
+  width: 48px;
+  height: 48px;
+}
+
+.habilidades .material-symbols-outlined {
+  font-size: 48px;
+  color: orange;
+}
+
+.estudando li {
+  border-style: dashed;
+}
+
+/* stacks no celular */
+@media (max-width: 760px) {
+  #stacks {
+    display: flex;
+  }
+
+  .habilidades>p {
+    margin-top: 24px;
+  }
+}
+
+
+/* =====================================================
+   7. CONTATO
+   ===================================================== */
+#contato {
+  background: #f6f6f2;
+  color: #111;
+  align-items: center;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+#contato h5 {
+  font-size: 2.6rem;
+  margin: 8px 0 16px;
+}
+
+#contato>p {
+  max-width: 520px;
+}
+
+#contato .botoes {
+  opacity: 1;
+  gap: 14px;
+}
+
+#contato .vazio {
+  color: #111;
+  border: 2px solid orange;
+}
+
+.local {
+  margin-top: 24px;
+  font-size: 0.9rem;
+}
+
+
+/* =====================================================
+   8. RODAPÉ FINAAAAAAAAAAAL
+   ===================================================== */
+footer {
+  text-align: center;
+  padding: 30px;
+}
+
+footer a {
+  color: orange;
 }

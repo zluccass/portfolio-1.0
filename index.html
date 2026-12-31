@@ -12,6 +12,8 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
     rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://googleapis.com" />
 </head>
 
 <body>
@@ -27,30 +29,30 @@
   </header>
 
   <!-- SESSÃO 1 -->
-  <section class="inicio">
-    <h1>Lucas Pereira</h1>
-    <img class="foto" src="foto.png" alt="Foto do Lucas">
-    <h2>Estudante de Engenharia de Software</h2>
+  <section id="inicio" class="inicio">
+    <div class="inicio-texto">
+      <h1>Lucas Pereira</h1>
+      <h2 id="digitando">Estudante de Engenharia de Software</h2>
+      <p>Sou movido a curiosidade. Gosto de tecnologia, de entender como as coisas funcionam e de aprender colocando a
+        mão na massa.</p>
 
-    <p>
-      Sou movido a curiosidade. Gosto de tecnologia, de entender como as
-      coisas funcionam e de aprender colocando a mão na massa.
-    </p>
-    <p>Disponível para estágio</p>
+      <ul class="destaques">
+        <li><span class="material-symbols-outlined">school</span>Universidade Católica de Brasília</li>
+        <li><span class="material-symbols-outlined">code</span>Java e MySQL</li>
+        <li><span class="material-symbols-outlined">location_on</span>Águas Lindas · GO</li>
+      </ul>
 
-    <div>
       <div class="botoes">
-        <a class="btn cheio" href="#projetos">
-          Ver Projetos
-          <span class="material-symbols-outlined">arrow_forward</span>
-        </a>
-
-        <a class="btn vazio" href="#sobre">
-          Sobre Mim
-          <span class="material-symbols-outlined">person</span>
-        </a>
+        <a class="btn cheio" href="#Projetos">Ver Projetos <span
+            class="material-symbols-outlined">arrow_forward</span></a>
+        <a class="btn vazio" href="#sobre">Sobre Mim <span class="material-symbols-outlined">person</span></a>
       </div>
     </div>
+
+    <figure class="inicio-foto">
+      <div class="moldura"><img class="foto" src="img/foto.png" alt="Foto do Lucas"></div>
+      <p class="status"><span class="ponto"></span> Disponível para estágio</p>
+    </figure>
   </section>
 
   <!-- SESSÃO 2 -->
@@ -76,7 +78,7 @@
 
   <!-- SESSÃO 3 -->
   <section id="Projetos">
-    <h2>Projeto</h2>
+    <h2 class="tituloProjeto">Projetos</h2>
 
     <article class="card projeto">
       <div class="capa">
@@ -88,7 +90,7 @@
       </div>
 
       <div class="corpo">
-        <p class="sub">↗ Sistema de gestão para clínica médica</p>
+        
 
         <p id="descricao" class="descricao">
           O IntegraMed nasceu de um projeto de banco de dados na faculdade. A
@@ -118,27 +120,31 @@
               <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
             </a>
 
-            <button id="ver-fotos" class="fotos">VER FOTOS</button>
+            <button id="ver-fotos" class="fotos">
+              VER FOTOS
+              <span class="material-symbols-outlined">grid_view</span>
+            </button>
+
           </div>
+
+
+          <dialog id="galeria">
+            <div class="cabecalho">
+              <h2>Galeria do Projeto</h2>
+              <button id="fechar" aria-label="Fechar">✕</button>
+            </div>
+
+            <div class="grade">
+              <img src="img/clinica.png" alt="Tela inicial" />
+              <img src="img/cadastro.png" alt="Cadastro de usuário" />
+              <img src="img/agendar.png" alt="Agendamento de consulta" />
+            </div>
+          </dialog>
+
+          <dialog id="ampliada">
+            <img id="foto-grande" alt="" />
+          </dialog>
         </div>
-
-        <dialog id="galeria">
-          <div class="cabecalho">
-            <h2>Galeria do Projeto</h2>
-            <button id="fechar" aria-label="Fechar">✕</button>
-          </div>
-
-          <div class="grade">
-            <img src="img/clinica.png" alt="Tela inicial" />
-            <img src="img/cadastro.png" alt="Cadastro de usuário" />
-            <img src="img/agendar.png" alt="Agendamento de consulta" />
-          </div>
-        </dialog>
-
-        <dialog id="ampliada">
-          <img id="foto-grande" alt="" />
-        </dialog>
-      </div>
     </article>
 
     <article class="card projeto">
@@ -147,7 +153,10 @@
       </div>
 
       <div class="corpo">
-        <p class="sub">↗ Novo projeto em desenvolvimento</p>
+        <p class="sub">
+          <span class="material-symbols-outlined">trending_up</span>
+          Novo projeto em desenvolvimento
+        </p>
 
         <p class="descricao">
           Em breve, um novo projeto estará disponível por aqui.
@@ -158,35 +167,33 @@
         </ul>
 
         <div class="rodape">
-          <span>Em breve</span>
         </div>
       </div>
     </article>
   </section>
 
   <!-- SESSÃO 4 -->
-  <section>
+  <section id="stacks">
     <h5>Stacks</h5>
-
-    <p>O que eu sei</p>
+    <p>O QUE EU SEI</p>
 
     <div class="habilidades">
       <ul class="ferramentas">
-        <li>Java</li>
-        <li>C</li>
-        <li>MySQL</li>
-        <li>SQL</li>
-        <li>GitHub</li>
+        <li><img src="https://skillicons.dev/icons?i=java" alt="">Java</li>
+        <li><img src="https://skillicons.dev/icons?i=c" alt="">C</li>
+        <li><img src="https://skillicons.dev/icons?i=mysql" alt="">MySQL</li>
+        <li><span class="material-symbols-outlined">database</span>SQL</li>
+        <li><img src="https://skillicons.dev/icons?i=github" alt="">GitHub</li>
       </ul>
 
-      <p>Estudando agora</p>
+      <p>ESTUDANDO AGORA</p>
 
       <ul class="estudando">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>React</li>
-        <li>TypeScript</li>
+        <li><img src="https://skillicons.dev/icons?i=html" alt="">HTML</li>
+        <li><img src="https://skillicons.dev/icons?i=css" alt="">CSS</li>
+        <li><img src="https://skillicons.dev/icons?i=js" alt="">JavaScript</li>
+        <li><img src="https://skillicons.dev/icons?i=react" alt="">React</li>
+        <li><img src="https://skillicons.dev/icons?i=ts" alt="">TypeScript</li>
       </ul>
     </div>
   </section>
@@ -198,52 +205,33 @@
     <h5>Bora conversar?</h5>
 
     <p>
-      Tem uma vaga, um projeto ou uma dica pra quem está começando?
+      Tem uma vaga, um projeto ou uma dica pra quem está começando??
       Me chama, vou gostar de ouvir.
     </p>
 
     <div class="informacoes">
-      <div class="item-contato">
-        <span>E-mail</span>
-
-        <a href="mailto:Lucaspensador123@gmail.com">
-          Lucaspensador123@gmail.com
+      <div class="botoes">
+        <a class="btn cheio" href="https://www.linkedin.com/in/lucas-pereira-a066b7327/" target="_blank">
+          LinkedIn <span class="material-symbols-outlined">work</span>
+        </a>
+        <a class="btn vazio" href="https://github.com/zluccass" target="_blank">
+          GitHub <span class="material-symbols-outlined">code</span>
         </a>
       </div>
-
-      <div class="item-contato">
-        <span>LinkedIn</span>
-
-        <a href="https://www.linkedin.com/in/lucas-pereira-a066b7327/" target="_blank">
-          LinkedIn
-        </a>
-      </div>
-
-      <div class="item-contato">
-        <span>GitHub</span>
-
-        <a href="https://github.com/zluccass" target="_blank">
-          GitHub
-        </a>
-      </div>
-
-      <div class="item-contato">
-        <span>Local</span>
-
-        <p>Águas Lindas de Goiás · Disponível para o DF</p>
-      </div>
+      <p class="local">Águas Lindas de Goiás - Disponível para o DF</p>
+    </div>
     </div>
   </section>
 
   <!-- RODAPÉ -->
   <footer>
-    <p>Feito por Lucas Pereira</p>
+    <p>Feito por Lucas Pereira de Sousa</p>
 
     <p>© 2027</p>
 
-    <a href="#">Voltar ao topo ↑</a>
+    <a href="#">Voltar ao topo </a>
   </footer>
-   <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>
