@@ -36,16 +36,15 @@ section{
         flex-direction: column;
 }
 
-.se
+.sessao1{
+      justify-content: center;
+      height: 100vh;
+      align-items: center;
 
-
-
-
-
-
-
-
-
+      h1{
+        font-size: 7vh;
+      }
+}
 
 html { scroll-behavior: smooth; }
 
@@ -53,6 +52,8 @@ html { scroll-behavior: smooth; }
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
+  justify-content: center;
+  margin-top: 28px;
 }
 
 .btn {
@@ -60,10 +61,11 @@ html { scroll-behavior: smooth; }
   align-items: center;
   gap: 10px;
   padding: 14px 24px;
-  border: 1px solid orange;
+  border: 1px solid rgb(255, 166, 0, 0.788);
   border-radius: 4px;
   font-weight: bold;
   text-decoration: none;
+  border-radius: 40px;
 }
 
 .cheio { background: orange; color: #111; }
