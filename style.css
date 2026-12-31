@@ -32,7 +32,7 @@ p {
   gap: 10px;
   justify-content: flex-start;
   margin-top: 28px;
-  opacity: 0.8;
+  opacity: 1;
   transition: all .3s;
 }
 
@@ -41,7 +41,7 @@ p {
   align-items: center;
   gap: 10px;
   padding: 14px 24px;
-  border: 1px solid rgb(255, 166, 0, 0.788);
+  border: 1px solid rgba(255, 166, 0, 0.801);
   border-radius: 4px;
   font-weight: bold;
   text-decoration: none;
@@ -72,16 +72,18 @@ header {
   padding: 16px 4%;
   justify-content: end;
   align-items: center;
-  backdrop-filter: blur(20px);
+  backdrop-filter: blur(30px);
   position: fixed;
   top: 0;
   left: 0;
   z-index: 99;
-  background-color: rgba(255, 166, 0, 0.788);
+  background-color: rgb(219, 148, 16);
+  border-bottom: 1px solid #111;
 
   ul {
     display: flex;
-    gap: 24px;
+    gap: 32px;
+    font-size: 16px;
     list-style-type: none;
   }
 }
@@ -89,6 +91,14 @@ header {
 header ul li a {
   color: white;
   text-decoration: none;
+  transition: 0.3s;
+}
+
+header ul li a:hover {
+  text-decoration: underline;
+  text-decoration-color: rgb(0, 0, 0);
+  text-decoration-thickness: 4px;
+  text-underline-offset: 6px;
 }
 
 /* menu no celular */
@@ -144,14 +154,16 @@ header ul li a {
 
 /* disponível para estágio */
 .inicio .status {
-  display: inline-flex;
+  display: flex;
+  width: fit-content;  
+  margin: 16px auto 0;
   align-items: center;
   gap: 15px;
   padding: 10px 15px;
   border: 1px solid orange;
   color: orange;
   font-weight: 600;
-  opacity: 0.7;
+  opacity: 0.9;
 }
 
 .ponto {
@@ -195,11 +207,6 @@ header ul li a {
   justify-content: flex-start;
   opacity: 1;
   margin-top: 32px;
-}
-
-/*  foto e moldura  */
-.inicio-foto {
-  width: min(40%, 540px);
 }
 
 .moldura {
@@ -294,6 +301,7 @@ header ul li a {
   .inicio-foto {
     width: 100%;
     max-width: 380px;
+    text-align: center;
   }
 
   .inicio h1 {
