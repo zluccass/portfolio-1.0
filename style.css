@@ -1,3 +1,4 @@
+/* pagina inteira */
 * {
   padding: 0;
   margin: 0;
@@ -37,7 +38,7 @@ p {
   background: orange;
 }
 
-/* botões (início e contato) */
+/* botões iniciais */
 .botoes {
   display: flex;
   flex-wrap: wrap;
@@ -73,9 +74,7 @@ p {
 }
 
 
-/* =====================================================
-   2. MENU
-   ===================================================== */
+/* MENU */
 
 header {
   width: 100%;
@@ -156,6 +155,7 @@ header nav ul li a {
   font-weight: 800;
 }
 
+/* logo no celular */
 @media (max-width: 760px) {
   header {
     flex-wrap: wrap;
@@ -164,11 +164,11 @@ header nav ul li a {
   }
 
   .logo {
-    font-size: 1.2rem;
+    font-size: 0.75;
   }
 
   header nav ul li {
-    padding: 0 8px;
+    padding: 0 6px;
   }
 
   header nav ul li a {
@@ -176,9 +176,8 @@ header nav ul li a {
   }
 }
 
-/* =====================================================
-   3. INÍCIO
-   ===================================================== */
+
+/* INÍCIO */
 .inicio {
   flex-direction: row;
   justify-content: space-between;
@@ -193,7 +192,7 @@ header nav ul li a {
 
 .inicio-texto {
   flex: 2;
-  transform: translate(250px, -50px);
+  padding-left: 8vw;
 }
 
 .inicio h1 {
@@ -250,7 +249,6 @@ header nav ul li a {
 }
 
 /* moldura */
-
 .moldura {
   position: relative;
   padding: 18px;
@@ -316,20 +314,35 @@ header nav ul li a {
 @media (max-width: 760px) {
   .inicio {
     flex-direction: column-reverse;
-  }
-
-   .inicio h1 {
-    font-size: 11vw;
+    align-items: center;
+    padding: 120px 20px 50px;
   }
 
   .inicio-texto {
+    flex: none;
+    width: 100%;
+    padding-left: 0;
     transform: none;
+    text-align: center;
+  }
+
+  .inicio-foto {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .inicio p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .inicio .botoes {
+    justify-content: center;
   }
 }
 
-/* =====================================================
-   4. SOBRE MIM
-   ===================================================== */
+/* SOBRE MIM */
 #sobre {
   background: #f6f6f2;
   color: #111;
@@ -374,6 +387,7 @@ header nav ul li a {
   text-align: left;
 }
 
+/* frase principal*/
 .sobre-frase strong {
   color: orange;
   text-shadow: 0 0 10px rgb(255, 136, 0);
@@ -390,16 +404,39 @@ header nav ul li a {
   text-align: left;
 }
 
+/* sobre no celular */
 @media (max-width: 760px) {
+  #sobre {
+    padding: 40px 20px;
+  }
+
+  .tituloSobre {
+    font-size: 2.4rem;
+    text-shadow: none;
+  }
+
   .sobre-duas {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .sobre-frase {
+    font-size: 1.7rem;
+    text-align: center;
+    padding: 0;
+  }
+
+  .sobre-texto {
+    border-left: 0;
+    border-top: 4px solid orange;
+    padding: 24px 4px 0;
+    font-size: 0.95rem;
   }
 }
 
-/* =====================================================
-   5. PROJETOS
-   ===================================================== */
+
+/* PROJETOS */
 #Projetos {
   background: #111;
   padding-top: 80px;
@@ -407,7 +444,7 @@ header nav ul li a {
 
 }
 
-/* dois cards lado a lado */
+/* cards um do lado do outro */
 #Projetos {
   display: flex;
   flex-direction: row;
@@ -432,7 +469,7 @@ header nav ul li a {
   text-shadow: 0 0 10px rgb(255, 255, 255);
 }
 
-/*  card */
+/* cards */
 .card.projeto {
   padding: 0;
   overflow: hidden;
@@ -450,7 +487,6 @@ header nav ul li a {
     0 0 35px rgba(255, 166, 0, 0.2);
 }
 
-
 #Projetos .card {
   max-width: none;
   background: #272727;
@@ -459,7 +495,7 @@ header nav ul li a {
   flex: 0 1 400px;
 }
 
-/* capa */
+/* design */
 .capa {
   position: relative;
 }
@@ -505,7 +541,7 @@ header nav ul li a {
   margin-bottom: 18px;
 }
 
-/* mostra só 3 linhas */
+/* mostrar só 3 linhas */
 .descricao {
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -536,7 +572,7 @@ header nav ul li a {
   margin-bottom: 22px;
 }
 
-/* tecnologias */
+/* ferramentas */
 .caixas {
   display: flex;
   flex-wrap: wrap;
@@ -558,7 +594,7 @@ header nav ul li a {
   margin-bottom: 26px;
 }
 
-/* rodapé do card*/
+/* linhazinha do card*/
 .rodape {
   display: flex;
   flex-wrap: wrap;
@@ -634,12 +670,6 @@ dialog {
   margin: auto;
 }
 
-/* fundo desfocado */
-dialog::backdrop {
-  background: rgba(0, 0, 0, 0.6);
-  backdrop-filter: blur(16px);
-}
-
 .cabecalho {
   display: flex;
   justify-content: space-between;
@@ -699,9 +729,7 @@ dialog::backdrop {
 }
 
 
-/* =====================================================
-   6. STACKS
-   ===================================================== */
+/* STACKS */
 #stacks {
   background: #111;
   border-top: 3px solid orange;
@@ -786,9 +814,7 @@ dialog::backdrop {
 }
 
 
-/* =====================================================
-   7. CONTATO
-   ===================================================== */
+/* CONTATOS */
 #contato {
   background: #f6f6f2;
   color: #111;
@@ -811,9 +837,13 @@ dialog::backdrop {
   gap: 14px;
 }
 
-#contato .vazio {
-  color: #111;
-  border: 2px solid orange;
+/* Interações e visualizações */
+#contato .btn {
+  background: linear-gradient(90deg, rgb(255, 166, 0), rgb(94, 68, 15));
+  color: #000000;
+  border: 1px solid rgba(255, 166, 0, 0.801);
+  padding: 8px 14px;
+  font-size: 13px;
 }
 
 .contato {
@@ -827,10 +857,37 @@ dialog::backdrop {
   font-weight: 800;
 }
 
+#copiar-email {
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
 
-/* =====================================================
-   8. RODAPÉ FINAAAAAAAAAAAL
-   ===================================================== */
+/* contato no celular */
+@media (max-width: 760px) {
+  #contato {
+    padding: 50px 16px;
+  }
+
+  #contato h2 {
+    font-size: 2.4rem;
+  }
+
+  #contato .botoes {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #contato .btn {
+    justify-content: center;
+  }
+}
+
+/* FINALZIN */
 footer {
   text-align: center;
   border-top: 3px solid orange;
@@ -839,4 +896,12 @@ footer {
 
 footer a {
   color: orange;
+}
+
+/* finalzin no celular */
+@media (max-width: 760px) {
+  footer {
+    padding: 16px;
+    font-size: 14px;
+  }
 }
