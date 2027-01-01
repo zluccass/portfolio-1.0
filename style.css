@@ -68,7 +68,7 @@ p {
 header {
   width: 100%;
   display: flex;
-  padding: 16px 4%;
+  padding: 8px 4%;
   justify-content: end;
   align-items: center;
   backdrop-filter: blur(30px);
@@ -151,8 +151,8 @@ header nav ul li a {
   align-items: center;
   gap: 48px;
   height: auto;
-  min-height: 100vh;
-  padding: 110px 6% 60px;
+  min-height: 75vh;
+  padding: 100px 6% 40px;
   text-align: left;
   background: #111;
 }
@@ -347,7 +347,7 @@ header nav ul li a {
   grid-template-columns: 1fr 2fr;
   gap: 40px;
   align-items: center;
-  padding: 90px 6%;
+  padding: 50px 6%;
 }
 
 #sobre {
@@ -851,7 +851,7 @@ dialog::backdrop {
    ===================================================== */
 footer {
   text-align: center;
-  padding: 30px;
+  padding: 15px;
 }
 
 footer a {
