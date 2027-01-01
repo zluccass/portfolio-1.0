@@ -25,8 +25,10 @@ p {
   opacity: 0.8;
 }
 
-.tituloSobre::after, .tituloProjeto::after,
-#stacks h5::after, #contato h2::after {
+.tituloSobre::after,
+.tituloProjeto::after,
+#stacks h5::after,
+#contato h2::after {
   content: "";
   display: block;
   width: 80px;
@@ -221,7 +223,7 @@ header nav ul li a {
   margin: 16px auto 0;
   align-items: center;
   gap: 15px;
-  padding: 10px 15px;
+  padding: 1px 15px;
   text-shadow: 0 0 10px orange;
   color: orange;
   font-weight: 600;
@@ -304,24 +306,24 @@ header nav ul li a {
   animation: piscar 1s step-end infinite;
 }
 
+@keyframes piscar {
+  50% {
+    opacity: 0;
+  }
+}
+
 /*  início no celular */
 @media (max-width: 760px) {
   .inicio {
     flex-direction: column-reverse;
   }
 
-  .inicio-foto {
-    width: 100%;
-    max-width: 380px;
-    text-align: center;
+   .inicio h1 {
+    font-size: 11vw;
   }
 
-  .inicio h1 {
-    font-size: 11vw;
-
-    .inicio-texto {
-      transform: none;
-    }
+  .inicio-texto {
+    transform: none;
   }
 }
 
@@ -354,54 +356,46 @@ header nav ul li a {
   text-shadow: 0 0 10px black;
 }
 
-.sobre-card p {
+.sobre-duas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  text-align: center;
+}
+
+.sobre-frase {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2.6rem;
+  line-height: 1.2;
+  opacity: 1;
+  padding: 0 50px;
+  text-align: left;
+}
+
+.sobre-frase strong {
+  color: orange;
+  text-shadow: 0 0 10px rgb(255, 136, 0);
   line-height: 1.8;
-  flex: 1;
-  color: rgba(255, 255, 255, 0.75);
+  font-weight: 500;
 }
 
-@media (max-width: 700px) {
-  .sobre-card {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-  }
-
-  .tituloSobre {
-    min-width: auto;
-  }
-}
-
-.sobre-card {
-  max-width: 700px;
-  padding: 28px;
-  margin-top: 20px;
-}
-
-#sobre .sobre-card {
-  max-width: none;
-  margin: 0;
-  background: white;
-  border: 0;
+.sobre-texto {
   border-left: 6px solid orange;
-  box-shadow: none;
-}
-
-#sobre .sobre-card p {
-  color: #222;
-  font-size: 1.05rem;
-}
-
-#sobre .sobre-card {
-  max-width: 800px;
+  padding-left: 88px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.8;
+  text-align: left;
 }
 
 @media (max-width: 760px) {
-  #sobre {
+  .sobre-duas {
     grid-template-columns: 1fr;
+    gap: 28px;
   }
 }
-
 
 /* =====================================================
    5. PROJETOS
@@ -535,6 +529,7 @@ header nav ul li a {
   font: 1rem monospace;
   cursor: pointer;
   padding: 0;
+  font-size: 1.1rem;
 }
 
 #Projetos .ver-mais {
@@ -811,13 +806,6 @@ dialog::backdrop {
   text-shadow: 0 0 10px rgb(0, 0, 0);
 }
 
-#contato h5 {
-  font-size: 2.0rem;
-  margin: 8px 0 18px;
-  text-transform: uppercase;
-  font-weight: 800;
-}
-
 #contato .botoes {
   opacity: 1;
   gap: 14px;
@@ -828,9 +816,15 @@ dialog::backdrop {
   border: 2px solid orange;
 }
 
+.contato {
+  font-size: 16px;
+  font-weight: 600;
+}
+
 .local {
-  margin-top: 24px;
-  font-size: 0.9rem;
+  margin-top: 35px;
+  font-size: 14px;
+  font-weight: 800;
 }
 
 
