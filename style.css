@@ -42,7 +42,6 @@ p {
   gap: 10px;
   padding: 14px 24px;
   border: 1px solid rgba(255, 166, 0, 0.801);
-  border-radius: 4px;
   font-weight: bold;
   text-decoration: none;
 }
@@ -78,18 +77,18 @@ header {
   left: 0;
   z-index: 99;
   background-color: rgb(219, 148, 16);
-  border-bottom: 1px solid #111;
+  border-bottom: 4px solid #ffffff;
 
   ul {
     display: flex;
     gap: 32px;
-    font-size: 16px;
+    font-size: 14px;
     list-style-type: none;
   }
 }
 
 header ul li a {
-  color: white;
+  color: rgb(0, 0, 0);
   text-decoration: none;
   transition: 0.3s;
 }
@@ -112,6 +111,36 @@ header ul li a:hover {
   }
 }
 
+/* --- marca e divisões --- */
+header {
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.7rem;
+  font-weight: 900;
+  color: #111;
+  padding: 6px 16px;
+  text-decoration: none;
+}
+
+header nav ul { gap: 0; }
+header nav ul li { padding: 0 22px; }
+header nav ul li + li { border-left: 4px solid #111; }
+
+header nav ul li a {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+@media (max-width: 760px) {
+  header { flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .logo { font-size: 1.2rem; }
+  header nav ul li { padding: 0 8px; }
+  header nav ul li a { font-size: 0.85rem; }
+}
 
 /* =====================================================
    3. INÍCIO
@@ -155,7 +184,7 @@ header ul li a:hover {
 /* disponível para estágio */
 .inicio .status {
   display: flex;
-  width: fit-content;  
+  width: fit-content;
   margin: 16px auto 0;
   align-items: center;
   gap: 15px;
@@ -245,7 +274,6 @@ header ul li a:hover {
   aspect-ratio: 1;
   object-fit: cover;
   border: 0;
-  border-radius: 0;
   box-shadow: none;
 }
 
@@ -344,7 +372,6 @@ header ul li a:hover {
   padding: 40px;
   background-color: #151515;
   border: 1px solid #292929;
-  border-radius: 16px;
 }
 
 .sobre-card p {
@@ -377,7 +404,6 @@ header ul li a:hover {
   background: white;
   border: 0;
   border-left: 6px solid orange;
-  border-radius: 0;
   box-shadow: none;
 }
 
@@ -397,6 +423,7 @@ header ul li a:hover {
 }
 
 
+
 /* =====================================================
    5. PROJETOS
    ===================================================== */
@@ -408,8 +435,10 @@ header ul li a:hover {
 
 /* dois cards lado a lado */
 #Projetos {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
 }
 
@@ -417,6 +446,7 @@ header ul li a:hover {
   grid-column: 1 / -1;
   align-items: center;
   text-align: center;
+  width: 100%;
 }
 
 .tituloProjeto {
@@ -430,14 +460,25 @@ header ul li a:hover {
   padding: 0;
   overflow: hidden;
   max-width: 560px;
+  border: 1px solid #292929;
+  transition: all 0.3s ease;
+}
+
+
+.card.projeto:hover {
+  border-color: orange;
+  box-shadow:
+    0 0 5px rgba(255, 166, 0, 0.5),
+    0 0 15px rgba(255, 166, 0, 0.3),
+    0 0 30px rgba(255, 166, 0, 0.15);
 }
 
 #Projetos .card {
   max-width: none;
   background: #171717;
   border: 1px solid #333;
-  border-radius: 16px;
   overflow: hidden;
+  flex: 0 1 400px;
 }
 
 /* capa */
@@ -448,7 +489,7 @@ header ul li a:hover {
 .capa img {
   display: block;
   width: 100%;
-  height: 250px;
+  height: 200px;
   object-fit: cover;
   object-position: top;
 }
@@ -468,27 +509,17 @@ header ul li a:hover {
   font-size: 1.5rem;
 }
 
-.selo {
-  display: inline-block;
-  margin-right: 6px;
-  padding: 3px 10px;
-  border-radius: 4px;
-  background: #333;
-  font-size: 0.8rem;
-  font-weight: bold;
-}
-
 /* texto do card */
 .corpo {
   padding: 20px;
 }
 
 #Projetos .corpo {
-  padding: 28px;
+  padding: 22px;
 }
 
 .sub {
-  color: orange;
+  color: rgb(255, 166, 0);
   font-family: monospace;
   display: flex;
   align-items: center;
@@ -496,7 +527,7 @@ header ul li a:hover {
 }
 
 #Projetos .sub {
-  font-size: 1.4rem;
+  font-size: 1.1rem;
   font-weight: bold;
   margin-bottom: 18px;
 }
@@ -564,34 +595,42 @@ header ul li a:hover {
   gap: 12px;
   justify-content: space-between;
   align-items: center;
-  border-top: 1px solid #333;
+  border-top: 1px solid #ffffff;
   padding-top: 16px;
-  font: 0.9rem monospace;
+  font-size: 12px;
   color: #999;
 }
 
 .acoes {
   display: flex;
   gap: 8px;
+  margin-left: auto;
+}
+
+.icone {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: orange;
 }
 
 .icone img {
   display: block;
-  width: 42px;
-  height: 42px;
+  width: 26px;
+  height: 26px;
 }
 
 .fotos {
   background: orange;
   color: #000000;
   border: 0;
-  border-radius: 1px;
   padding: 0 16px;
   display: inline-flex;
   align-items: center;
-  gap: 6px; 
+  gap: 6px;
   font-weight: 900;
-   font-family: Arial, sans-serif;
+  font-family: Arial, sans-serif;
   cursor: pointer;
 }
 
@@ -601,7 +640,7 @@ header ul li a:hover {
   align-items: center;
   justify-content: center;
   background-color: #080808cc;
-  height: 250px;
+  height: 200px;
 }
 
 .em-breve h3 {
@@ -618,7 +657,6 @@ dialog {
   background: #141414;
   color: white;
   border: 1px solid #333;
-  border-radius: 12px;
   padding: 20px;
 }
 
@@ -659,7 +697,7 @@ dialog::backdrop {
   height: 220px;
   object-fit: cover;
   object-position: top;
-  border: 1px solid #333;
+  border: 1px solid #ffffff;
   cursor: zoom-in;
   transition: 0.2s;
 }
