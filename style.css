@@ -9,7 +9,7 @@ html {
 }
 
 body {
-  background-color: #111111;
+  background-color: #111;
   color: rgb(255, 255, 255, 0.9);
   font-family: "Poppins";
 }
@@ -23,6 +23,16 @@ section {
 
 p {
   opacity: 0.8;
+}
+
+.tituloSobre::after, .tituloProjeto::after,
+#stacks h5::after, #contato h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 6px;
+  margin: 14px auto 0;
+  background: orange;
 }
 
 /* botões (início e contato) */
@@ -47,7 +57,7 @@ p {
 }
 
 .cheio {
-  background: orange;
+  background: linear-gradient(90deg, orange, rgb(63, 41, 1));
   color: #111;
 }
 
@@ -57,7 +67,7 @@ p {
 }
 
 .btn:hover {
-  opacity: 0.85;
+  opacity: 0.68;
 }
 
 
@@ -78,6 +88,7 @@ header {
   z-index: 99;
   background-color: rgb(219, 148, 16);
   border-bottom: 4px solid #ffffff;
+  text-shadow: 0 0 10px black;
 
   ul {
     display: flex;
@@ -90,7 +101,6 @@ header {
 header ul li a {
   color: rgb(0, 0, 0);
   text-decoration: none;
-  transition: 0.3s;
 }
 
 header ul li a:hover {
@@ -123,11 +133,20 @@ header {
   color: #111;
   padding: 6px 16px;
   text-decoration: none;
+  text-shadow: 0 0 10px black;
 }
 
-header nav ul { gap: 0; }
-header nav ul li { padding: 0 22px; }
-header nav ul li + li { border-left: 4px solid #111; }
+header nav ul {
+  gap: 0;
+}
+
+header nav ul li {
+  padding: 0 22px;
+}
+
+header nav ul li+li {
+  border-left: 4px solid #111;
+}
 
 header nav ul li a {
   font-family: "Poppins", sans-serif;
@@ -136,10 +155,23 @@ header nav ul li a {
 }
 
 @media (max-width: 760px) {
-  header { flex-wrap: wrap; justify-content: center; gap: 10px; }
-  .logo { font-size: 1.2rem; }
-  header nav ul li { padding: 0 8px; }
-  header nav ul li a { font-size: 0.85rem; }
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  header nav ul li {
+    padding: 0 8px;
+  }
+
+  header nav ul li a {
+    font-size: 0.85rem;
+  }
 }
 
 /* =====================================================
@@ -159,7 +191,7 @@ header nav ul li a {
 
 .inicio-texto {
   flex: 2;
-  transform: translate(250px,-50px);
+  transform: translate(250px, -50px);
 }
 
 .inicio h1 {
@@ -168,6 +200,7 @@ header nav ul li a {
   white-space: nowrap;
   line-height: 1.1;
   margin: 20px 0 8px;
+  text-shadow: 0 0 10px rgb(190, 190, 190);
 }
 
 .inicio h2 {
@@ -189,7 +222,7 @@ header nav ul li a {
   align-items: center;
   gap: 15px;
   padding: 10px 15px;
-  border: 1px solid orange;
+  text-shadow: 0 0 10px orange;
   color: orange;
   font-weight: 600;
   opacity: 0.9;
@@ -200,6 +233,7 @@ header nav ul li a {
   height: 10px;
   border-radius: 50%;
   background: orange;
+  text-shadow: 0 0 10px orange;
   animation: pulsar 1.6s infinite;
 }
 
@@ -218,7 +252,7 @@ header nav ul li a {
 .moldura {
   position: relative;
   padding: 18px;
-  background: #191919;
+  background: #3f3f3f;
 }
 
 .moldura::before,
@@ -227,7 +261,7 @@ header nav ul li a {
   position: absolute;
   width: 70px;
   height: 70px;
-  border: 4px solid orange;
+  border: 4px solid rgb(255, 166, 0);
 }
 
 .moldura::before {
@@ -284,6 +318,10 @@ header nav ul li a {
 
   .inicio h1 {
     font-size: 11vw;
+
+    .inicio-texto {
+      transform: none;
+    }
   }
 }
 
@@ -308,11 +346,12 @@ header nav ul li a {
 }
 
 .tituloSobre {
-  grid-column: 1 / -1;
-  font-size: 2.4rem;
-  margin-bottom: 20px;
-  align-items: center;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 3.5rem;
+  text-transform: uppercase;
   text-align: center;
+  margin: 0 0 32px;
+  text-shadow: 0 0 10px black;
 }
 
 .sobre-card p {
@@ -368,10 +407,10 @@ header nav ul li a {
    5. PROJETOS
    ===================================================== */
 #Projetos {
-  background: #1b1b1b;
+  background: #111;
   padding-top: 80px;
   padding-bottom: 80px;
-  
+
 }
 
 /* dois cards lado a lado */
@@ -391,9 +430,12 @@ header nav ul li a {
 }
 
 .tituloProjeto {
-  grid-column: 1 / -1;
-  font-size: 2.4rem;
-  margin-bottom: 20px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 32px;
+  text-shadow: 0 0 10px rgb(255, 255, 255);
 }
 
 /*  card */
@@ -405,18 +447,19 @@ header nav ul li a {
   transition: all 0.3s ease;
 }
 
-
-.card.projeto:hover {
+#Projetos .card.projeto:hover {
   border-color: orange;
+  transform: translateY(-4px);
   box-shadow:
-    0 0 5px rgba(255, 166, 0, 0.5),
-    0 0 15px rgba(255, 166, 0, 0.3),
-    0 0 30px rgba(255, 166, 0, 0.15);
+    0 0 8px rgba(255, 166, 0, 0.7),
+    0 0 20px rgba(255, 166, 0, 0.4),
+    0 0 35px rgba(255, 166, 0, 0.2);
 }
+
 
 #Projetos .card {
   max-width: none;
-  background: #171717;
+  background: #272727;
   border: 1px solid #333;
   overflow: hidden;
   flex: 0 1 400px;
@@ -442,7 +485,6 @@ header nav ul li a {
   bottom: 0;
   padding: 60px 20px 10px;
   background: linear-gradient(transparent, #1c1c1c);
-  /* degradê sobre a foto */
 }
 
 .capa-texto h3 {
@@ -678,13 +720,19 @@ dialog::backdrop {
 }
 
 #stacks h5 {
-  font-size: 2.4rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 32px;
+  text-shadow: 0 0 10px rgb(255, 255, 255);
 }
 
 #stacks p {
   margin: 28px 0 16px;
   color: orange;
-  font-weight: 600;
+  font-weight: 800;
+  font-size: 17px;
 }
 
 /* blocos das linguagens */
@@ -705,7 +753,7 @@ dialog::backdrop {
   gap: 10px;
   width: 112px;
   padding: 18px 8px;
-  background: #151515;
+  background: #272727;
   border: 1px solid #292929;
   font-size: 0.85rem;
   transition: 0.2s;
@@ -715,6 +763,10 @@ dialog::backdrop {
 .estudando li:hover {
   border-color: orange;
   transform: translateY(-4px);
+  box-shadow:
+    0 0 8px rgba(255, 166, 0, 0.7),
+    0 0 20px rgba(255, 166, 0, 0.4),
+    0 0 35px rgba(255, 166, 0, 0.2);
 }
 
 .habilidades img {
@@ -750,9 +802,20 @@ dialog::backdrop {
   padding: 70px 20px;
 }
 
+#contato h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 32px;
+  text-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
 #contato h5 {
-  font-size: 2.6rem;
-  margin: 8px 0 16px;
+  font-size: 2.0rem;
+  margin: 8px 0 18px;
+  text-transform: uppercase;
+  font-weight: 800;
 }
 
 #contato .botoes {
