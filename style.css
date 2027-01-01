@@ -75,7 +75,6 @@ p {
 
 
 /* MENU */
-
 header {
   width: 100%;
   display: flex;
@@ -163,10 +162,6 @@ header nav ul li a {
     gap: 10px;
   }
 
-  .logo {
-    font-size: 0.75;
-  }
-
   header nav ul li {
     padding: 0 6px;
   }
@@ -177,7 +172,7 @@ header nav ul li a {
 }
 
 
-/* INÍCIO */
+/* INICIO */
 .inicio {
   flex-direction: row;
   justify-content: space-between;
@@ -341,6 +336,7 @@ header nav ul li a {
     justify-content: center;
   }
 }
+
 
 /* SOBRE MIM */
 #sobre {
