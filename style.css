@@ -111,15 +111,15 @@ header ul li a:hover {
   }
 }
 
-/* --- marca e divisões --- */
 header {
   justify-content: space-between;
 }
 
+/* Logo */
 .logo {
   font-family: "Poppins", sans-serif;
-  font-size: 1.7rem;
-  font-weight: 900;
+  font-size: 1.3rem;
+  font-weight: 800;
   color: #111;
   padding: 6px 16px;
   text-decoration: none;
@@ -157,9 +157,9 @@ header nav ul li a {
   background: #111;
 }
 
-/*  texto  */
 .inicio-texto {
-  flex: 1;
+  flex: 2;
+  transform: translate(250px,-50px);
 }
 
 .inicio h1 {
@@ -213,30 +213,7 @@ header nav ul li a {
   }
 }
 
-/* faculdade, linguagens e local */
-.destaques {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px 28px;
-  list-style: none;
-  margin-top: 24px;
-}
-
-.destaques li {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.destaques span {
-  color: orange;
-}
-
-.inicio .botoes {
-  justify-content: flex-start;
-  opacity: 1;
-  margin-top: 32px;
-}
+/* moldura */
 
 .moldura {
   position: relative;
@@ -277,36 +254,9 @@ header nav ul li a {
   box-shadow: none;
 }
 
-.inicio-foto figcaption {
-  margin-top: 14px;
-  text-align: center;
-  font-family: monospace;
-  font-size: 1rem;
-  color: #aaa;
-}
-
-/*  tamanho da foto  */
 .inicio-foto {
   width: min(100%, 370px);
   margin-right: 15%;
-}
-
-/*  centralizar o texto */
-.inicio-texto {
-  text-align: center;
-}
-
-.inicio-texto p {
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.inicio .destaques {
-  justify-content: center;
-}
-
-.inicio .botoes {
-  justify-content: center;
 }
 
 /* efeito de digitação  */
@@ -345,6 +295,7 @@ header nav ul li a {
   color: #111;
   display: grid;
   grid-template-columns: 1fr 2fr;
+  border-top: 3px solid orange;
   gap: 40px;
   align-items: center;
   padding: 50px 6%;
@@ -362,16 +313,6 @@ header nav ul li a {
   margin-bottom: 20px;
   align-items: center;
   text-align: center;
-}
-
-/*  card do texto  */
-.sobre-card {
-  display: flex;
-  align-items: center;
-  gap: 50px;
-  padding: 40px;
-  background-color: #151515;
-  border: 1px solid #292929;
 }
 
 .sobre-card p {
@@ -423,7 +364,6 @@ header nav ul li a {
 }
 
 
-
 /* =====================================================
    5. PROJETOS
    ===================================================== */
@@ -431,6 +371,7 @@ header nav ul li a {
   background: #1b1b1b;
   padding-top: 80px;
   padding-bottom: 80px;
+  
 }
 
 /* dois cards lado a lado */
@@ -514,10 +455,6 @@ header nav ul li a {
   padding: 20px;
 }
 
-#Projetos .corpo {
-  padding: 22px;
-}
-
 .sub {
   color: rgb(255, 166, 0);
   font-family: monospace;
@@ -584,10 +521,6 @@ header nav ul li a {
   margin-bottom: 26px;
 }
 
-#Projetos .caixas li {
-  padding: 9px 16px;
-}
-
 /* rodapé do card*/
 .rodape {
   display: flex;
@@ -617,8 +550,8 @@ header nav ul li a {
 
 .icone img {
   display: block;
-  width: 26px;
-  height: 26px;
+  width: 35px;
+  height: 35px;
 }
 
 .fotos {
@@ -667,7 +600,7 @@ dialog {
 /* fundo desfocado */
 dialog::backdrop {
   background: rgba(0, 0, 0, 0.6);
-  backdrop-filter: blur(8px);
+  backdrop-filter: blur(16px);
 }
 
 .cabecalho {
@@ -794,10 +727,6 @@ dialog::backdrop {
   color: orange;
 }
 
-.estudando li {
-  border-style: dashed;
-}
-
 /* stacks no celular */
 @media (max-width: 760px) {
   #stacks {
@@ -826,10 +755,6 @@ dialog::backdrop {
   margin: 8px 0 16px;
 }
 
-#contato>p {
-  max-width: 520px;
-}
-
 #contato .botoes {
   opacity: 1;
   gap: 14px;
@@ -851,7 +776,8 @@ dialog::backdrop {
    ===================================================== */
 footer {
   text-align: center;
-  padding: 15px;
+  border-top: 3px solid orange;
+  padding: 10px;
 }
 
 footer a {
