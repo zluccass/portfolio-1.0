@@ -112,3 +112,4 @@ function escrever() {
 }
 
 escrever();
+

@@ -3,6 +3,7 @@
 
 
 <!-- Cabeçalho -->
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,17 +15,18 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
     rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
 </head>
 
 <!-- Pagina inteira -->
+
 <body>
   <header>
     <a class="logo" href="#inicio">&lt;@Lucas /&gt;</a>
     <nav>
       <ul>
         <li><a href="#inicio">Início</a></li>
-        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#sobre">Sobre</a></li>
         <li><a href="#Projetos">Projetos</a></li>
         <li><a href="#stacks">Stacks</a></li>
         <li><a href="#contato">Contato</a></li>
@@ -42,8 +44,8 @@
 
       <div class="botoes">
         <a class="btn cheio" href="#Projetos">Ver Projetos <span
-            class="material-symbols-outlined">arrow_forward</span></a>
-        <a class="btn vazio" href="#sobre">Sobre Mim <span class="material-symbols-outlined">person</span></a>
+            class="material-symbols-outlined" style="-webkit-text-stroke: 1px">arrow_forward</span></a>
+        <a class="btn vazio" href="#sobre">Sobre Mim<span class="material-symbols-outlined">person</span></a>
       </div>
     </div>
 
@@ -54,28 +56,28 @@
   </section>
 
   <!-- SESSÃO 2 -->
-<section id="sobre">
-  <h2 class="tituloSobre">Sobre Mim</h2>
+  <section id="sobre">
+    <h2 class="tituloSobre">Sobre Mim</h2>
 
-  <div class="sobre-duas">
-    <p class="sobre-frase">Foi o computador que me trouxe até a <strong>programação.</strong></p>
+    <div class="sobre-duas">
+      <p class="sobre-frase">Foi o computador que me trouxe até a <strong>programação.</strong></p>
 
-    <div class="sobre-texto">
-      <p>Sou estudante de Engenharia de Software na Universidade Católica de
-        Brasília e sempre tive curiosidade em entender como a tecnologia
-        funciona. O interesse por computadores foi o que me aproximou da
-        programação e me motivou a seguir nessa área.
-        Gosto de aprender coisas novas, explorar diferentes tecnologias e
-        transformar conhecimento em prática por meio de projetos. Acredito
-        que cada experiência é uma oportunidade de evoluir, desenvolver
-        minhas habilidades e encontrar novas soluções.
-        Atualmente, busco uma oportunidade de estágio em Tecnologia e
-        Informática, onde possa colocar meus conhecimentos em prática,
-        aprender com outros profissionais e continuar construindo minha
-        trajetória na área.</p>
+      <div class="sobre-texto">
+        <p>Sou estudante de Engenharia de Software na Universidade Católica de
+          Brasília e sempre tive curiosidade em entender como a tecnologia
+          funciona. O interesse por computadores foi o que me aproximou da
+          programação e me motivou a seguir nessa área.
+          Gosto de aprender coisas novas, explorar diferentes tecnologias e
+          transformar conhecimento em prática por meio de projetos. Acredito
+          que cada experiência é uma oportunidade de evoluir, desenvolver
+          minhas habilidades e encontrar novas soluções.
+          Atualmente, busco uma oportunidade de estágio em Tecnologia e
+          Informática, onde possa colocar meus conhecimentos em prática,
+          aprender com outros profissionais e continuar construindo minha
+          trajetória na área.</p>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
   <!-- SESSÃO 3 -->
   <section id="Projetos">
@@ -127,7 +129,7 @@
             </a>
 
             <button id="ver-fotos" class="fotos">
-              VER 
+              VER
               FOTOS
               <span class="material-symbols-outlined">grid_view</span>
             </button>
@@ -215,16 +217,21 @@
     </p>
 
     <div class="informacoes">
-      <div class="botoes">
-        <a class="btn cheio" href="https://www.linkedin.com/in/lucas-pereira-a066b7327/" target="_blank">
-          LinkedIn <span class="material-symbols-outlined">work</span>
+      <div class="contatos-grade">
+        <a class="cartao-contato" href="https://github.com/zluccass" target="_blank">
+          <span class="material-symbols-outlined">code</span>
+          <div><strong>GitHub</strong><small>zluccass</small></div>
         </a>
-        <a class="btn vazio" href="https://github.com/zluccass" target="_blank">
-          GitHub <span class="material-symbols-outlined">code</span>
+
+        <a class="cartao-contato" href="https://www.linkedin.com/in/lucas-pereira-a066b7327/" target="_blank">
+          <span class="material-symbols-outlined">work</span>
+          <div><strong>LinkedIn</strong><small>in/lucas-pereira</small></div>
         </a>
-        <button id="copiar-email" class="btn vazio" type="button">
-          <span id="texto-email">Lucaspensador123@gmail.com</span>
-          <span class="material-symbols-outlined">content_copy</span>
+
+        <button id="copiar-email" class="cartao-contato cartao-email" type="button">
+          <span class="material-symbols-outlined">mail</span>
+          <div><strong>Copiar e-mail</strong><small id="texto-email">Lucaspensador123@gmail.com</small></div>
+          <span class="material-symbols-outlined icone-copiar">content_copy</span>
         </button>
       </div>
       <p class="local">Águas Lindas de Goiás - Disponível para o DF</p>
@@ -239,6 +246,7 @@
 
     <a href="#">Voltar ao topo </a>
   </footer>
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
