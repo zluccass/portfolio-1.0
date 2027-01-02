@@ -323,6 +323,7 @@ header nav ul li a {
     width: 100%;
     padding-left: 0;
     text-align: center;
+    transform: translateY(-30px);
   }
 
   .inicio-foto {
@@ -381,6 +382,7 @@ header nav ul li a {
   padding: 0 50px;
   text-align: left;
   font-weight: 700;
+  transform: translateY(-13px);
 }
 
 /* frase principal*/
@@ -427,7 +429,7 @@ header nav ul li a {
     border-left: 0;
     border-top: 4px solid orange;
     padding: 24px 4px 0;
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
 }
 
