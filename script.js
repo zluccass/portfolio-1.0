@@ -111,5 +111,5 @@ function escrever() {
     setTimeout(escrever, tempo);
 }
 
-escrever();
+setTimeout(escrever, 1200);
 
